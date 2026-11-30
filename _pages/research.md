@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-### Cosmology
+## Cosmology
 
 
-### Gravitational Lensing
+## Gravitational Lensing
