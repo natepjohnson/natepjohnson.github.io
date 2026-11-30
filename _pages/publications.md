@@ -14,8 +14,9 @@ redirect_from:
 
 Talks
 ======
-- [The Dependence of Halo Clustering on Subhalo Anisotropy and Planarity](https://natepjohnson.github.io/files/johnson_aas.pdf) (January 2025)
-
+- 247th AAS Meeting: [The Dependence of Halo Clustering on Subhalo Anisotropy and Planarity](https://natepjohnson.github.io/files/johnson_aas.pdf) (January 2026)
+- APS Mid-Atlantic Meeting 2025: [The Dependence of Halo Clustering on Subhalo Anisotropy and Planarity](https://natepjohnson.github.io/files/johnson_aps.pdf) (November 2025)
   
 Posters
 ======
+- COSMO-25: [The Dependence of Halo Clustering on Subhalo Anistropy](https://natepjohnson.github.io/files/johnson_cosmo.pdf) (October 2025)
