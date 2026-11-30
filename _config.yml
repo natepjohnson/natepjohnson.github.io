@@ -23,10 +23,10 @@ repository               : natepjohnson/natepjohnson.github.io
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Nathaniel P. Johnson"
   pronouns         : "he/him"  
-  bio              : "M.S. Physics Student"
+  bio              : "Graduate Student"
   location         : "Pittsburgh, PA"
   employer         : "University of Pittsburgh"
   uri              : # URL
